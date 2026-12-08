@@ -17,8 +17,8 @@
 
 (deftest find-program-on-path
   (ng (find-program *h* "parity-harness-no-such-program"))
-  #-windows
-  (ok (search "sh" (find-program *h* "sh")))
+  (unless (uiop:os-windows-p)
+    (ok (search "sh" (find-program *h* "sh"))))
   (let ((p (python)))
     (when p
       (ok (probe-command (list p "-c" "pass")))
