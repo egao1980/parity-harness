@@ -1,7 +1,7 @@
 (defsystem "parity-harness"
   :version "0.1.0"
   :description "Shared peer harness for cl-stack parity repos: program lookup, free ports, peer processes, Python and Node probes"
-  :author "egao1980"
+  :author "Nikolai Matiushev"
   :license "MIT"
   :depends-on ((:version "cl-stack-pathlib" "0.12.0")
                (:version "process-protocol" "0.4.0")
