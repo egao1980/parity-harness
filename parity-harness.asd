@@ -18,7 +18,7 @@
   :in-order-to ((test-op (test-op "parity-harness/tests"))))
 
 (defsystem "parity-harness/tests"
-  :depends-on ("parity-harness" "rove")
+  :depends-on ("parity-harness" (:version "rove" "0.15.1") (:version "rove-fixtures" "0.1.2"))
   :pathname "tests"
   :serial t
   :components ((:file "package")
